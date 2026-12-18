@@ -1,0 +1,32 @@
+name: Decision
+description: A question to settle and record.
+type: Decision
+projects: ["moonbase-io/2"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Constraints and what the decision blocks.
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: Each option with its trade-offs.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Recommendation
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: The decision, its ID and where it is recorded.

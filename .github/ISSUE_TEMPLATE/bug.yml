@@ -1,0 +1,39 @@
+name: Bug
+description: Something does not work as expected.
+type: Bug
+projects: ["moonbase-io/2"]
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+  - type: input
+    id: where
+    attributes:
+      label: Component and version
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: Redaction
+      options:
+        - label: Logs and text contain no secrets, keys or tokens
+          required: true

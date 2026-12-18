@@ -1,0 +1,24 @@
+name: Task
+description: A concrete piece of work.
+type: Task
+projects: ["moonbase-io/2"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent
+      placeholder: owner/repo#123

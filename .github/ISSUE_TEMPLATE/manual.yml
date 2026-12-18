@@ -1,0 +1,38 @@
+name: Manual step
+description: A step done by hand by the owner.
+type: Task
+labels: ["manual"]
+projects: ["moonbase-io/2"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verification
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent
+      placeholder: owner/repo#123
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: Redaction
+      options:
+        - label: No secrets, keys, tokens or recovery shares will be posted here
+          required: true

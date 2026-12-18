@@ -1,0 +1,33 @@
+name: Story
+description: A deliverable slice of an epic with acceptance criteria.
+type: Story
+projects: ["moonbase-io/2"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What exists or works when this is done, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent epic
+      placeholder: owner/repo#123
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
